@@ -1,0 +1,22 @@
+{
+    "ensemble_method": "Fixed Reference Rank Averaging",
+    "models": {
+        "CatBoost Optimized": "catboost_optimized.pkl",
+        "XGBoost Optimized": "xgb_optimized.pkl",
+        "LightGBM Optimized": "lgbm_optimized.pkl"
+    },
+    "weights": {
+        "CatBoost Optimized": 0.3333333333333333,
+        "XGBoost Optimized": 0.3333333333333333,
+        "LightGBM Optimized": 0.3333333333333333
+    },
+    "reference_size": 108168,
+    "reference_month": 6,
+    "rank_method": "average",
+    "score_range": [
+        0,
+        1
+    ],
+    "validation_roc_auc": 0.8947661901072179,
+    "validation_average_precision": 0.1850013781236166
+}

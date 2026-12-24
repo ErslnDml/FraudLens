@@ -1,0 +1,22 @@
+{
+    "selected_model": "Rank Averaging",
+    "component_models": [
+        "CatBoost Optimized",
+        "XGBoost Optimized",
+        "LightGBM Optimized"
+    ],
+    "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+    ],
+    "reference_month": 6,
+    "test_month": 7,
+    "review_policy": "Top-K",
+    "review_capacity_percent": 15,
+    "tie_breaking": "stable_original_order",
+    "fraud_loss": 10000,
+    "review_cost": 50,
+    "false_positive_cost": 100,
+    "prevention_rate": 0.9
+}

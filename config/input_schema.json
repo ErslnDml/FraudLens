@@ -1,0 +1,415 @@
+{
+    "input_features": [
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w"
+    ],
+    "model_features": [
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "prev_address_months_count_missing",
+        "current_address_months_count_missing",
+        "bank_months_count_missing",
+        "session_length_in_minutes_missing",
+        "device_distinct_emails_8w_missing",
+        "intended_balcon_amount_missing"
+    ],
+    "categorical_features": [
+        "payment_type",
+        "employment_status",
+        "housing_status",
+        "source",
+        "device_os"
+    ],
+    "binary_features": [
+        "email_is_free",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "has_other_cards",
+        "foreign_request",
+        "keep_alive_session"
+    ],
+    "numerical_features": [
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "credit_risk_score",
+        "bank_months_count",
+        "proposed_credit_limit",
+        "session_length_in_minutes",
+        "device_distinct_emails_8w"
+    ],
+    "missing_indicators": [
+        "prev_address_months_count_missing",
+        "current_address_months_count_missing",
+        "bank_months_count_missing",
+        "session_length_in_minutes_missing",
+        "device_distinct_emails_8w_missing",
+        "intended_balcon_amount_missing"
+    ],
+    "feature_details": {
+        "income": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 0.1,
+            "observed_max": 0.9,
+            "default": 0.6000000000000001,
+            "allow_missing": false,
+            "observed_values": [
+                0.1,
+                0.2,
+                0.3,
+                0.4,
+                0.5,
+                0.6000000000000001,
+                0.7000000000000001,
+                0.8,
+                0.9
+            ]
+        },
+        "name_email_similarity": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 1.4345504845275636e-06,
+            "observed_max": 0.9999993177937188,
+            "default": 0.4997465015739429,
+            "allow_missing": false
+        },
+        "prev_address_months_count": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 5.0,
+            "observed_max": 377.0,
+            "default": 32.0,
+            "allow_missing": true
+        },
+        "current_address_months_count": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 0.0,
+            "observed_max": 425.0,
+            "default": 53.0,
+            "allow_missing": true
+        },
+        "customer_age": {
+            "type": "numerical",
+            "dtype": "int64",
+            "observed_min": 10.0,
+            "observed_max": 90.0,
+            "default": 30.0,
+            "allow_missing": false,
+            "observed_values": [
+                10.0,
+                20.0,
+                30.0,
+                40.0,
+                50.0,
+                60.0,
+                70.0,
+                80.0,
+                90.0
+            ]
+        },
+        "days_since_request": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 4.036859788721786e-09,
+            "observed_max": 76.58147717238822,
+            "default": 0.0153073449946021,
+            "allow_missing": false
+        },
+        "intended_balcon_amount": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 0.0001807800022068,
+            "observed_max": 112.9569276953714,
+            "default": 32.6078696949232,
+            "allow_missing": true
+        },
+        "payment_type": {
+            "type": "categorical",
+            "categories": [
+                "AA",
+                "AB",
+                "AC",
+                "AD",
+                "AE"
+            ],
+            "default": "AB",
+            "allow_missing": false
+        },
+        "zip_count_4w": {
+            "type": "numerical",
+            "dtype": "int64",
+            "observed_min": 1.0,
+            "observed_max": 6700.0,
+            "default": 1361.0,
+            "allow_missing": false
+        },
+        "velocity_6h": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": -130.45692803910583,
+            "observed_max": 16715.565404174275,
+            "default": 5961.19060814348,
+            "allow_missing": false
+        },
+        "velocity_24h": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 1324.7868315979606,
+            "observed_max": 9506.896596111665,
+            "default": 5020.409768884521,
+            "allow_missing": false
+        },
+        "velocity_4w": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 2863.783336049241,
+            "observed_max": 6994.764200834217,
+            "default": 5117.561725706918,
+            "allow_missing": false
+        },
+        "bank_branch_count_8w": {
+            "type": "numerical",
+            "dtype": "int64",
+            "observed_min": 0.0,
+            "observed_max": 2381.0,
+            "default": 10.0,
+            "allow_missing": false
+        },
+        "date_of_birth_distinct_emails_4w": {
+            "type": "numerical",
+            "dtype": "int64",
+            "observed_min": 0.0,
+            "observed_max": 39.0,
+            "default": 9.0,
+            "allow_missing": false
+        },
+        "employment_status": {
+            "type": "categorical",
+            "categories": [
+                "CA",
+                "CB",
+                "CC",
+                "CD",
+                "CE",
+                "CF",
+                "CG"
+            ],
+            "default": "CA",
+            "allow_missing": false
+        },
+        "credit_risk_score": {
+            "type": "numerical",
+            "dtype": "int64",
+            "observed_min": -170.0,
+            "observed_max": 389.0,
+            "default": 120.0,
+            "allow_missing": false
+        },
+        "email_is_free": {
+            "type": "binary",
+            "allowed_values": [
+                0,
+                1
+            ],
+            "default": 1,
+            "allow_missing": false
+        },
+        "housing_status": {
+            "type": "categorical",
+            "categories": [
+                "BA",
+                "BB",
+                "BC",
+                "BD",
+                "BE",
+                "BF",
+                "BG"
+            ],
+            "default": "BC",
+            "allow_missing": false
+        },
+        "phone_home_valid": {
+            "type": "binary",
+            "allowed_values": [
+                0,
+                1
+            ],
+            "default": 0,
+            "allow_missing": false
+        },
+        "phone_mobile_valid": {
+            "type": "binary",
+            "allowed_values": [
+                0,
+                1
+            ],
+            "default": 1,
+            "allow_missing": false
+        },
+        "bank_months_count": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 1.0,
+            "observed_max": 32.0,
+            "default": 15.0,
+            "allow_missing": true
+        },
+        "has_other_cards": {
+            "type": "binary",
+            "allowed_values": [
+                0,
+                1
+            ],
+            "default": 0,
+            "allow_missing": false
+        },
+        "proposed_credit_limit": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 190.0,
+            "observed_max": 2100.0,
+            "default": 200.0,
+            "allow_missing": false,
+            "observed_values": [
+                190.0,
+                200.0,
+                210.0,
+                490.0,
+                500.0,
+                510.0,
+                990.0,
+                1000.0,
+                1500.0,
+                1900.0,
+                2000.0,
+                2100.0
+            ]
+        },
+        "foreign_request": {
+            "type": "binary",
+            "allowed_values": [
+                0,
+                1
+            ],
+            "default": 0,
+            "allow_missing": false
+        },
+        "source": {
+            "type": "categorical",
+            "categories": [
+                "INTERNET",
+                "TELEAPP"
+            ],
+            "default": "INTERNET",
+            "allow_missing": false
+        },
+        "session_length_in_minutes": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 0.0032623528255633,
+            "observed_max": 85.89914319274027,
+            "default": 5.237647594965571,
+            "allow_missing": true
+        },
+        "device_os": {
+            "type": "categorical",
+            "categories": [
+                "linux",
+                "macintosh",
+                "other",
+                "windows",
+                "x11"
+            ],
+            "default": "linux",
+            "allow_missing": false
+        },
+        "keep_alive_session": {
+            "type": "binary",
+            "allowed_values": [
+                0,
+                1
+            ],
+            "default": 1,
+            "allow_missing": false
+        },
+        "device_distinct_emails_8w": {
+            "type": "numerical",
+            "dtype": "float64",
+            "observed_min": 0.0,
+            "observed_max": 2.0,
+            "default": 1.0,
+            "allow_missing": true,
+            "observed_values": [
+                0.0,
+                1.0,
+                2.0
+            ]
+        }
+    }
+}

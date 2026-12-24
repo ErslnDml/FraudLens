@@ -1,0 +1,17 @@
+{
+    "depth": 4,
+    "learning_rate": 0.03235556113283537,
+    "l2_leaf_reg": 1.4553333926326362,
+    "bagging_temperature": 1.8327869190715715,
+    "border_count": 64,
+    "auto_class_weights": "SqrtBalanced",
+    "iterations": 1500,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "bootstrap_type": "Bayesian",
+    "task_type": "GPU",
+    "devices": "0",
+    "random_seed": 42,
+    "verbose": 100,
+    "allow_writing_files": false
+}

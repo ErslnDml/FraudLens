@@ -1,0 +1,33 @@
+{
+    "base_scenario": {
+        "fraud_loss": 10000,
+        "review_cost": 50,
+        "false_positive_cost": 100,
+        "prevention_rate": 0.9
+    },
+    "sensitivity_scenarios": {
+        "fraud_losses": [
+            2500,
+            5000,
+            10000,
+            25000,
+            50000
+        ],
+        "review_costs": [
+            25,
+            50,
+            100
+        ],
+        "false_positive_costs": [
+            50,
+            100,
+            250
+        ],
+        "prevention_rates": [
+            0.7,
+            0.8,
+            0.9,
+            1.0
+        ]
+    }
+}
